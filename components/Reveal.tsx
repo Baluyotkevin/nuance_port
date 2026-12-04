@@ -5,7 +5,7 @@ import Image from "next/image";
 export default function Reveal({
   words,
   image,
-  heading = "The nuance is...",
+  heading = "the nuance is...",
 }: {
   words: string[];
   image: string;
@@ -88,7 +88,7 @@ export default function Reveal({
           {/* Div 1: heading */}
           <div className="pt-12 text-center md:w-1/2 md:pt-[calc(22vh+0.75rem)] md:text-left">
             <h1
-              className={`text-2xl font-light leading-tight transition-[opacity,transform] duration-1000 ease-out md:text-6xl ${
+              className={`protage-thin text-2xl font-light leading-tight transition-[opacity,transform] duration-1000 ease-out md:text-6xl ${
                 ready ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
               }`}
             >
@@ -98,9 +98,9 @@ export default function Reveal({
 
           {/* Div 2: scrolls inside the photo */}
           <div
-            ref={scroller}
-            className="min-h-0 flex-1 overflow-y-auto text-center text-2xl font-light [scrollbar-width:none] md:w-2/3 md:text-left md:text-6xl [&::-webkit-scrollbar]:hidden"
-          >
+          ref={scroller}
+  className="protage-thin min-h-0 flex-1 overflow-y-auto pl-[16px] text-center text-2xl [scrollbar-width:none] md:w-2/3 md:text-left md:text-6xl [&::-webkit-scrollbar]:hidden"
+>
             {/* Top spacer: pushes the first word to the bottom on mobile */}
             <div className="h-[18vh] md:h-[22vh]" />
 

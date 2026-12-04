@@ -50,3 +50,29 @@ body {
     cursor: none !important;
   }
 }
+@font-face {
+  font-family: "Gestalo Light Slanted";
+  src: url("/fonts/Gestalo-LightSlanted.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+.gestalo-slanted {
+  font-family: "Gestalo Light Slanted", sans-serif;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "GC Protage Thin";
+  src: url("/fonts/GCProtage-Thin.woff") format("woff");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+.protage-thin {
+  font-family: "GC Protage Thin", sans-serif;
+  font-weight: 100;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0, "dlig" 0, "hlig" 0;
+}
