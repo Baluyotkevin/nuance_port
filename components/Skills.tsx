@@ -7,7 +7,7 @@ export default function Skills() {
 
       <div className="grid grid-cols-2 gap-x-4 opacity-60 md:grid-cols-4">
         {creditLists.map((credit) => (
-          <ul key={credit.id} className="space-y-1 text-base md:text-lg">
+          <ul key={credit.id} className="gestalo-slanted space-y-1 text-base md:text-lg">
             <li>{credit.name}</li>
           </ul>
         ))}

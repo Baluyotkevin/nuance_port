@@ -43,13 +43,21 @@ type Project = {
 
 export const projects: Project[] = [
   {
-    id: 1,
-    title: "Jennifer Lopez",
-    homePhotos: ["/images/jlo/image1.png", "/images/jlo/image2.jpg", "/images/jlo/image3.jpg"],
-    // videos: ["/images/jlo/video1.mp4", "/images/jlo/video2.mp4"],
-    projectPhotos: [],
-    youtubeUrl: "https://www.youtube.com/watch?v=MXIe0Nu9w_4",
-  },
+  id: 1,
+  title: "Jennifer Lopez",
+  homePhotos: [
+    "/images/jlo/image1.png",
+    "/images/jlo/image2.jpg",
+    "/images/jlo/image3.jpg"
+  ],
+  projectPhotos: [],
+  youtubeUrl: "https://www.youtube.com/watch?v=MXIe0Nu9w_4",
+  vimeoUrl: [
+    "https://vimeo.com/1252555112",
+    "https://vimeo.com/1252554620",
+    "https://vimeo.com/1252553661"
+  ],
+},
   {
     id: 2,
     title: "Pokemon",

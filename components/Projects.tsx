@@ -8,7 +8,7 @@ export default function Projects() {
     <section id="projects" className="mx-auto max-w-[1440px] px-4 pb-16 md:px-10 md:pb-24">
       {projects.map((p) => (
         <article key={p.title} className="mb-14 md:mb-20">
-          <Link href={`/projects/${p.id}`} className="mb-3 block px-2 text-base hover:underline md:px-1 md:text-lg">
+          <Link href={`/projects/${p.id}`} className="mb-3 block px-2 text-xl hover:underline md:px-1 md:text-2xl">
             {p.title}
           </Link>
 
