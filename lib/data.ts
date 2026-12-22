@@ -46,9 +46,9 @@ export const projects: Project[] = [
   id: 1,
   title: "Jennifer Lopez",
   homePhotos: [
-    "/images/jlo/image1.png",
-    "/images/jlo/image2.jpg",
-    "/images/jlo/image3.jpg"
+    "/images/jlo/image1-bw.png",
+    "/images/jlo/image2-bw.jpg",
+    "/images/jlo/image3-bw.jpg"
   ],
   projectPhotos: [],
   youtubeUrl: "https://www.youtube.com/watch?v=MXIe0Nu9w_4",
