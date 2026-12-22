@@ -13,18 +13,23 @@ export default function Projects() {
           </Link>
 
           {p.homePhotos && (
-            <div className="grid grid-cols-3 gap-2 md:gap-8">
-              {p.homePhotos.map((photo, index) => (
-                <Image
-                  key={index}
-                  src={photo}
-                  alt={p.title}
-                  width={800}
-                  height={600}
-                />
-              ))}
-            </div>
-          )}
+  <div className="grid grid-cols-3 gap-2 md:gap-8">
+    {p.homePhotos.map((photo, index) => (
+      <Link
+        key={index}
+        href={`/projects/${p.id}`}
+        className="block cursor-pointer"
+      >
+        <Image
+          src={photo}
+          alt={`${p.title} - Image ${index + 1}`}
+          width={800}
+          height={600}
+        />
+      </Link>
+    ))}
+  </div>
+)}
 
           {/* {p.videos && (
             <div className="grid grid-cols-3 gap-2 md:gap-8">
